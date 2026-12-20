@@ -57,6 +57,7 @@ A Large language model to assist with a variety of tasks by generating human-lik
 - [ChatGPT Desktop Application](https://github.com/lencx/ChatGPT) - ChatGPT Desktop Application.
 - [ChatGPT ProBot](https://github.com/oceanlvr/ChatGPT-ProBot) - A ChatGPT based GitHub APP.
 - [ChatGPT for Mac desktop](https://github.com/vincelwt/chatgpt-mac) - This is a simple mac app that makes ChatGPT live in your menubar.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Prompts
 
